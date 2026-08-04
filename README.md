@@ -106,6 +106,6 @@ This analysis helps businesses make data-driven decisions, improve sales strateg
 **Nousha**
 Computer Science Engineering Student
 
----
 
-Idi direct ga **README.md** lo paste cheyyi. ✅
+
+
