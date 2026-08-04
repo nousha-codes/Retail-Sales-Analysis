@@ -104,7 +104,7 @@ This analysis helps businesses make data-driven decisions, improve sales strateg
 ## Author
 
 **Nousha**
-Computer Science Engineering Student
+
 
 
 
